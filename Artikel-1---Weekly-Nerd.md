@@ -1,4 +1,3 @@
-In de post Wat is een goede frontend developer op CSS tricks staat een lijst interessante mensen die beschrijven wat een frontende developer is. Welke skills denk jij dat een goede frontender moet hebben en wat voor frontender ben jij eigenlijk? Lees ook de The great divide van Chris Coyer om deze vraag te beantwoorden.
 
 # Welke skills moet een goede frontender hebben?  
 
