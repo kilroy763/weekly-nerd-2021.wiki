@@ -3,6 +3,7 @@
 ## De artikelen
 * [Welke skills moet een goede frontender hebben?](https://github.com/kilroy763/weekly-nerd-2021/wiki/Artikel-1---Weekly-Nerd)
 * [Internet Toegankelijkheid](https://github.com/kilroy763/weekly-nerd-2021/wiki/Artikel-2---Weekly-Nerd)
+* [Media Queries](https://github.com/kilroy763/weekly-nerd-2021/wiki/Artikel-3---Weekly-Nerd)
 
 
 ## De vragen
