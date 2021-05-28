@@ -7,13 +7,25 @@ Ik heb dit geantwoord in mijn artikel dat [hier](https://github.com/kilroy763/we
 Het internet is er erg aan toe als het gaat om toegankelijkheid. Veel website's lopen hier erg op achter. Door mijn ervaring met Roger zijn het vak Human Centered Design ben ik erg geschrokken over de toegankelijkheid van het web. Ik heb de toegankelijkheid van het web, mijn ervaring hiermee en wat hier aan te doen is besproken in een zelf geschreven [artikel.](https://github.com/kilroy763/weekly-nerd-2021/wiki/Artikel-2---Weekly-Nerd).
 
 ## 3. Welke onderwerpen hebben de meeste indruk op je gemaakt
-Tijdens de minor heb ik echt super veel geleerd over web development. Ik heb van alle vakken wel wat opgepakt. Hieronder heb ik per vak staan wat mij is bijgebleven.
-* Web App From Scratch
-* CSS To The Rescue 
-* Progessive Web Apps
-* Browser Technologies
-* Human Centred Design
-* Real Time Web
+Tijdens de minor heb ik echt super veel geleerd over web development. Ik heb van alle vakken wel wat opgepakt. Hieronder heb ik per vak staan wat mij is bijgebleven.  
+
+* Web App From Scratch   
+Bij dit vak heb ik voor het eerst gewerkt met een API. Ik vond het erg interessant om hiermee te werken en vond het relatief makkelijk om de fetch uit te voeren.   
+
+* CSS To The Rescue   
+Bij dit vak heb ik een restaurant menu gemaakt in CSS, hierbij kwamen veel nieuwe properties voorbij die ik nog niet kende. Ook vond ik het erg interessant om op een "kunstige" manier te kijken naar CSS.  
+
+* Progessive Web Apps  
+Bij dit vak vond ik het erg interessant om te werken met een manifest en serviceworker. Ik had hier nog nooit van gehoord en vond het erg nuttig om te gebruiken. Dit ga ik in de toekomst vaker gebruiken!  
+
+* Browser Technologies  
+Tijdens dit vak was het erg interessant om te werken met progressive enhancement. Ook viel het mij op dat het makkelijker was dan verwacht. Als je het netjes toepast is het ook erg nuttig. Vooral voor oudere browsers en slomere internetsnelheden.  
+
+* Human Centred Design  
+Tijdens dit vak vond ik het erg interessant om te werken voor 1 persoon exclusief en voor hem een website te maken. Hierbij was ik vooral geschrokt over de toegankelijkheid van het web en hoe slecht een screenreader eigenlijk wel niet werkt. Dit zal mij voor altijd bij blijven.  
+
+* Real Time Web  
+Voor dit vak heb ik voor het eerst gewerkt met Sockets. Dit vond ik er leuk om te doen en was interessant om te krijgen. Toch vond ik het lastig om allemaal te doen maar ik weet zeker dat als ik het project nog een keer zal uitvoeren dat ik het beter begrijp en meer uit de tijd die ik ervoor had zou halen.
 
 
 
