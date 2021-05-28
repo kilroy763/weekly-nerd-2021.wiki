@@ -42,11 +42,12 @@ Hierbij geef je mee aan je CSS dat zodra de gebruiker dark mode aan heeft op zij
 Je kan ook hetzelfde als hierboven doen maar dan met ipv "prefers-color-scheme" "prefers-reduced-motion" gebruiken. Hierdoor zeg je "Zodra de gebruiker geen motion wilt zien op websites, voer dan de volgende code uit". Dit kan je gebruiken om bijvoorbeeld animaties uit te zetten op je pagina zodra een gebruiker geen motion wilt zien. Hierdoor geef je een prettige ervaring voor de gebruiker.   
 
 ## Was dat alles?
-Dit is nog lang niet alles. Je hebt veel meer media queries die je kan gebruiken om de gebruikersvriendelijkheid op je website te verhogen. Bekijk het volgende artikel van MDN voor nog meer media queries.  https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries.   
+Dit is nog lang niet alles. Je hebt veel meer media queries die je kan gebruiken om de gebruikersvriendelijkheid op je website te verhogen. Bekijk het volgende artikel van MDN voor nog meer media queries.  
+https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries.   
 Media queries zijn dus niet alleen maar voor responsiveness maar ook voor gebruikersvriendelijkheid.
 
+### Disclaimer
+Dit artikel is gemaakt op basis van de contexten die gekozen moesten worden voor het vak CSS To The Rescue. Zie de contexten hier:  
+https://cmda-minor-web.github.io/css-to-the-rescue-2021/index.html
 
 
-
-https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries
-https://medium.com/swlh/using-media-queries-in-css-1d7aa8d30dcf
