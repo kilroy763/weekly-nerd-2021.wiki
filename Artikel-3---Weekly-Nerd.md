@@ -1,4 +1,4 @@
-# Media Query
+# Media Queries
 Media Queries worden vaak gebruikt voor het responsive maken van websites. Door media queries kan je makkelijk op een bepaalde grootte de font size aanpassen zodat het er op de telefoon ook nog mooi uitziet. Dat kan bijvoorbeeld met de volgende code:
 ```
 @media only screen and (max-width: 600px) {
