@@ -1,3 +1,44 @@
 # Media Query
+Media Queries worden vaak gebruikt voor het responsive maken van websites. Door media queries kan je makkelijk op een bepaalde grootte de font size aanpassen zodat het er op de telefoon ook nog mooi uitziet. Dat kan bijvoorbeeld met de volgende code:
+```
+@media only screen and (max-width: 600px) {
+  body {
+    font-size: 1em;
+  }
+}
+```
+
+## Min en max width
+Hoe werkt het min en max width nou? Het is makkelijk door elkaar te halen hoe dat precies werkt en welke je moet gebruiken. Je moet het als volgt zien. De website begint altijd bij 0. Gebruik je max-width: 600px? Dan zeg je dat de code van de media query alleen uitgevoerd worden t/m 600px maximaal. Alles tussen 0px en 600px.  
+Gebruik je min-width:1100px? Dan zeg je dat de code van de media query alleen uitgevoerd moet worden wanneer de schermbreedte minimaal 1100px is of groter.
+
+## Er is meer!
+Media queries worden vaak voor het responsive maken gebruikt alleen je kan ze voor meer cases gebruiken. Zo kan je ook zeggen
+```
+@media print {
+  body {
+    font-size: 1em;
+  }
+}
+```
+Nu gebruik je print-style-sheets. Hierbij zeg je tegen de browser. Als je de webpagina print, voer dan de volgende CSS uit. Hierbij kan je de pagina anders stylen voor A4 papier. Je kan met @media print ook gebruik maken van centimers om zo alles perfect uit te lijnen.
+
+## Dark mode
+Je kan ook gebruik maken van de volgende media query:
+```
+@media (prefers-color-scheme: dark) {
+  button  { 
+         background: grey;  
+   }
+  header  { 
+         background: black; 
+   }
+}
+
+```
+
+Hierbij geef je mee aan je CSS dat zodra de gebruiker dark mode aan heeft op zijn device, voer dan de volgende kleuren uit voor bepaalde elementen. Dit is zeer gebruikersvriendelijk. Hierdoor ziet de gebruiker namenlijk jouw website met donkere elementen wat hij graag wilt zien omdat hij dat heeft aangegeven aan zijn systeem.
+
+
 https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries
 https://medium.com/swlh/using-media-queries-in-css-1d7aa8d30dcf
