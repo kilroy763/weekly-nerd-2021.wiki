@@ -46,6 +46,7 @@ BIA maakt vooral commerciele websites. Dit doen ze met Next.js, Contentful en Ve
 
 ### Mammut case: Build in amsterdam
 BIA maakt vaak websites zoals die van apple er ook uit zien. Dat lieten ze zien in de case. Dit was een website van een sportmerk. Hierin zag je dat ze vooral werkte met scroll animaties. Hierdoor houdt je je aandacht meer bij de website.
+BIA probeert altijd de animatis 60FPS te maken. Dit vinden ze erg belangrijk. Voor de website van de case hadden ze maar 6 weken.
 
 ## Triple
 Triple werkt vooral met React maar ook met Next.js en TypeScript. In hun college kregen we vooral voor hoe we met complexe situaties om moesten gaan. Dat hebben ze uitgelegd door de volgende 7 methodes.
