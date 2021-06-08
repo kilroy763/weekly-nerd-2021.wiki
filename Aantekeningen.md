@@ -58,3 +58,5 @@ Triple werkt vooral met React maar ook met Next.js en TypeScript. In hun college
 7. Neem een dagje rust.
 
 ## Mirabeau 
+Mirabeau is onderdeel van Cognizant. Bij Mirabeau staan designers en frontenders best dicht bij elkaar. Ze richten zich echt op de T-Shape devs. Hierbij heeft iedereen wel wat kennis van alles. Dit maakt de samenwerkingen in het bedrijf super.
+Bij Mirabeau staat Progessive Enhancement ook echt centraal. Dit vinden ze erg belangrijk.
