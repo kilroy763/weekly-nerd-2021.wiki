@@ -1,6 +1,7 @@
 # Weekly Nerd
 
 ## De aantekeningen
+* [Alle aantekeningen](https://github.com/kilroy763/weekly-nerd-2021/wiki/Aantekeningen)
 
 ## De artikelen
 * [Welke skills moet een goede frontender hebben?](https://github.com/kilroy763/weekly-nerd-2021/wiki/Artikel-1---Weekly-Nerd)
