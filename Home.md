@@ -38,5 +38,5 @@ Tijdens dit vak vond ik het erg interessant om te werken voor 1 persoon exclusie
 * Real Time Web - [repo](https://github.com/kilroy763/real-time-web-2021)    
 Voor dit vak heb ik voor het eerst gewerkt met Sockets. Dit vond ik er leuk om te doen en was interessant om te krijgen. Toch vond ik het lastig om allemaal te doen maar ik weet zeker dat als ik het project nog een keer zal uitvoeren dat ik het beter begrijp en meer uit de tijd die ik ervoor had zou halen.
 
-
+Terugkomend op de vraag denk ik dat PWA het meeste indruk op me heeft gemaakt. Ik vondt het erg interessant om bijvoorbeeld met de manifest en serviceworker te werken en had hier nog nooit van gehoord.
 
