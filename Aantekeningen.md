@@ -56,3 +56,5 @@ Triple werkt vooral met React maar ook met Next.js en TypeScript. In hun college
 5. Zoek je vraag op stackoverflow.
 6. Vraag een collega.
 7. Neem een dagje rust.
+
+## Mirabeau 
