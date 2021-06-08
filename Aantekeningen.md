@@ -40,3 +40,19 @@ Regels code -> 68014
 Files -> 730 
 Commits -> 2400+
 Merge requests 600+
+
+## BIA 
+BIA maakt vooral commerciele websites. Dit doen ze met Next.js, Contentful en Vercel.
+
+### Mammut case: Build in amsterdam
+BIA maakt vaak websites zoals die van apple er ook uit zien. Dat lieten ze zien in de case. Dit was een website van een sportmerk. Hierin zag je dat ze vooral werkte met scroll animaties. Hierdoor houdt je je aandacht meer bij de website.
+
+## Triple
+Triple werkt vooral met React maar ook met Next.js en TypeScript. In hun college kregen we vooral voor hoe we met complexe situaties om moesten gaan. Dat hebben ze uitgelegd door de volgende 7 methodes.
+1. Lees bepaalde documentatie. Misschien heb je het te vlug gedaan.
+2. Reversed coderen. Zet gemaakte code uit en zoek de fout.
+3. Gebruik je devtools
+4. Lees artikelen over het probleem.
+5. Zoek je vraag op stackoverflow.
+6. Vraag een collega.
+7. Neem een dagje rust.
