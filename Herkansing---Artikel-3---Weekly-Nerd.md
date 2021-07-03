@@ -7,6 +7,8 @@ Media Queries worden vaak gebruikt voor het responsive maken van websites. Door 
   }
 }
 ```
+Alleen kun je veel meer dan dit met mediaqueries. Hierom zal ik eerst toelichten wat je met de basis variant van media queries kan en vervolgens verschillende opties van media queries toelichten die niet veel mensen kennen.
+
 
 ## Min en max width
 Hoe werkt het min en max width nou? Het is makkelijk door elkaar te halen hoe dat precies werkt en welke je moet gebruiken. Je moet het als volgt zien. De website begint altijd bij 0. Gebruik je max-width: 600px? Dan zeg je dat de code van de media query alleen uitgevoerd worden t/m 600px maximaal. Alles tussen 0px en 600px.  
